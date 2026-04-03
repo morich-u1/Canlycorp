@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>morich 候補者限定キャリアページ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #f9fafb;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+        .morich-red { color: #E60012; }
+        .bg-morich-red { background-color: #E60012; }
+        .border-morich-red { border-color: #E60012; }
+        .corporate-overview {
+            background-color: #f0f4f8;
+            border-radius: 8px;
+        }
+        .morich-highlight {
+            border: 2px solid #E60012;
+            background-color: #fffafa;
+            position: relative;
+        }
+        .morich-highlight::before {
+            content: "morichオススメPoint";
+            position: absolute;
+            top: -14px;
+            left: 20px;
+            background-color: #E60012;
+            color: white;
+            padding: 2px 12px;
+            font-size: 0.875rem;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="pb-20">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+            <img src="morich_logo.jpg" alt="morich" class="h-10">
+            <span class="text-sm font-bold text-gray-500">Candidate Personalized Page</span>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 mt-8">
+        <section class="mb-12">
+            <h1 class="text-2xl font-bold mb-2">ご紹介企業情報</h1>
+            <p class="text-gray-600">あなたのこれからのキャリアを共に創る、morich厳選の企業情報をお届けします。</p>
+        </section>
+
+        <article id="company-1" class="bg-white shadow-lg rounded-2xl p-6 md:p-10 mb-16 border border-gray-100">
+            
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Confidential</span>
+                <span class="bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">N-1</span>
+                <span class="bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">コーポレート本部長候補</span>
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-black mb-6 leading-tight">
+                株式会社カンリー
+            </h2>
+
+            <div class="corporate-overview p-4 md:p-6 mb-8">
+                <h3 class="text-sm font-bold text-blue-800 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left">
+                        <tbody>
+                            <tr class="border-b border-gray-200">
+                                <th class="py-3 font-bold text-gray-600 w-1/3 md:w-1/4">本社住所</th>
+                                <td class="py-3 text-gray-800">〒140-0002 東京都品川区東品川2丁目2−20 天王洲オーシャンスクエア 6F</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <th class="py-3 font-bold text-gray-600">設立</th>
+                                <td class="py-3 text-gray-800">2018年8月15日</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <th class="py-3 font-bold text-gray-600">従業員数</th>
+                                <td class="py-3 text-gray-800">約150名（グループ連結・2024年現在）</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <th class="py-3 font-bold text-gray-600">上場区分</th>
+                                <td class="py-3 text-gray-800">未上場（IPO準備中：N-1期）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="prose max-w-none text-gray-700 leading-relaxed mb-10">
+                <p>Googleビジネスプロフィール（旧・Googleマイビジネス）やHP・各SNSの店舗情報の一括管理サービス「カンリー」の開発・提供を行う、2018年に設立し6期目を迎えるスタートアップ企業です。</p>
+                <p>「カンリー」は管理・運用コストの削減、データ分析により店舗運営上の課題を特定し施策の改善につなげる店舗管理クラウドサービスで、2020年6月のリリースから約3年で45,000店舗以上の顧客に有料契約で導入されています。業績としても解約率1%未満、YoY200%以上を常に達成する形で順調に推移しています。</p>
+                <p>新規事業の「フクリー」に関しても2023年10月にリリース。</p>
+                <p>2023年5月、ジャフコ グループ株式会社をリード投資家とした複数社を引受先とする第三者割当増資及び金融機関からの借入で約10億円の資金を調達。過去ラウンドを含めて累計調達額は約15億円となっています。 店舗の経営課題を包括的に解決していくソリューションとしてマーケティング以外の領域への事業ドメイン拡張も踏まえ、新たなフェーズへと挑戦中です。</p>
+                <p>また、デロイトトーマツグループが発表した日本のテクノロジー企業成長率ランキング「Technology Fast 50 2022 Japan」で2位を受賞しています。</p>
+            </div>
+
+            <div class="morich-highlight p-6 mb-10 rounded-lg">
+                <ul class="list-none space-y-2 font-bold mb-4">
+                    <li class="flex items-center text-red-600"><span class="mr-2">★</span>IPO準備フェーズ：N-1期</li>
+                    <li class="flex items-center text-red-600"><span class="mr-2">★</span>社長リレーション</li>
+                    <li class="flex items-center text-red-600"><span class="mr-2">★</span>経営陣とのカジュアル面談可</li>
+                    <li class="flex items-center text-red-600"><span class="mr-2">★</span>過去入社実績アリ</li>
+                </ul>
+                <p class="text-sm text-gray-700 leading-relaxed">
+                    現在N-1期、IPOを目前に控えた同社にて、共同代表が徹底的に考えたミッション「店舗経営を支える世界的なインフラを創る」と5つのバリュー（行動指針）に共感し、一緒に成長を牽引していただける方を求めています。<br><br>
+                    辰巳社長は非常にストイックでオープンなお人柄で、誰よりも熱意を持って事業に取り組まれている印象です。 イタンジ元執行役員のCHRO 兼 事業本部長・長谷川さん、Big4出身で資金調達やM&A経験豊富な冨岡さん、ビズリーチ初めCTO経験豊富なCAIO・萩野さん、元GunosyCTOの小出さん、名刺アプリEightのデザインチームをマネジメントされたCPO友近さん…など、経験豊富な役員陣が脇を固めております。<br><br>
+                    今後はM&Aやグローバル展開も積極的におこなっていかれる構想です。 毎週金曜夕方にウィンセッションをおこない、選考に進まれている候補者様にも見学してもらう非常にオープンな社風です。 業績への称賛はもちろん、バックオフィスやエンジニアの方々にフォーカスしたり部署を超えた投票制度もあり、組織が拡大していきながらも部署間の連携を重視されています。<br><br>
+                    ビジネス戦闘力の高い方々と切磋琢磨しながら、スピードあるベンチャー環境で熱意を持って事業に取り組んでいきたい方に大変オススメな企業です！
+                </p>
+            </div>
+
+            <div class="bg-gray-50 p-6 rounded-xl mb-10 border-l-4 border-gray-300">
+                <h3 class="font-bold text-lg mb-4">代表プロフィール</h3>
+                <div class="space-y-6">
+                    <div>
+                        <p class="font-bold text-gray-800">代表取締役Co-CEO 辰巳 衛 氏</p>
+                        <p class="text-sm text-gray-600">2015年 早稲田大学理工学部卒業。双日株式会社に入社。与信・事業投資の審査、国内外の空港M&Aを経験。2017年に米国公認会計士試験合格。株式会社カンリー共同創業者。</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-gray-800">代表取締役Co-CEO 秋山 祐太朗 氏</p>
+                        <p class="text-sm text-gray-600">2015年 早稲田大学社会科学部卒業。新卒で三井住友銀行に入行。個人・法人営業を経験後、SORABITO株式会社に転職。法人営業、新規事業立上げを経験。株式会社カンリー共同創業者。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10">
+                <h3 class="text-xl font-bold mb-6 flex items-center">
+                    <span class="bg-black text-white px-3 py-1 rounded mr-2 text-sm">JOB</span>
+                    【コーポレート本部】コーポレート本部長候補
+                </h3>
+                
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="font-bold border-b border-gray-200 pb-2 mb-3">募集背景</h4>
+                        <p class="text-gray-700 text-sm leading-relaxed">2020年にリリースした「カンリー店舗集客」は、導入13万店舗を突破しており、事業として急拡大を続けています。しかしその裏側で、コーポレート組織は未だ「50人規模」の体制のまま、多くの業務を人力で補っているのが実態です。<br><br>
+                        上場を見据え、複雑化する事業を支え抜くには、単なる管理に留まらず、AIやシステムを駆使したBPR（業務再構築）によって組織のレベルを抜本的に引き上げる“転換点”を迎えています。そこで本部長には、経営層のパートナーとして、属人化を排した「仕組みで回る組織」の未来を形づくることを期待しています。</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold border-b border-gray-200 pb-2 mb-3">仕事内容</h4>
+                        <ul class="list-disc list-inside text-sm text-gray-700 space-y-1">
+                            <li>コーポレート本部（経理・総務・労務・情報システム・法務）の統括マネジメント</li>
+                            <li>金融機関・証券会社との折衝</li>
+                            <li>監査法人との折衝</li>
+                            <li>IPO準備</li>
+                            <li>子会社統制・ガバナンス設計及び運用</li>
+                            <li>メンバーの採用・育成・評価</li>
+                            <li>会議体運営（取締役会、経営会議等）</li>
+                            <li>その他特命事項</li>
+                        </ul>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div class="bg-blue-50 p-4 rounded">
+                            <h5 class="font-bold mb-2">必須スキル</h5>
+                            <ul class="list-disc list-inside space-y-1 text-gray-600">
+                                <li>5名以上のマネジメント経験</li>
+                                <li>事業会社での上場準備経験または上場企業での管理部長の経験</li>
+                                <li>論理的思考力と折衝能力</li>
+                                <li>スピード感ある環境での意思決定経験</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded">
+                            <h5 class="font-bold mb-2">勤務条件</h5>
+                            <p class="text-gray-600">勤務地：東京（天王洲アイル）</p>
+                            <p class="text-gray-600">リモート：ハイブリッド勤務</p>
+                            <p class="text-gray-600">副業：条件によって「可」</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 pt-8">
+                <h3 class="text-sm font-bold text-gray-400 mb-4 uppercase tracking-widest">External Links</h3>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://biz.can-ly.com/" target="_blank" class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-bold hover:bg-gray-50 transition shadow-sm">企業サイト</a>
+                    <a href="https://fuk-ly.com/" target="_blank" class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-bold hover:bg-gray-50 transition shadow-sm">フクリー</a>
+                    <a href="https://note.com/canly/n/na4dd8c0b62c2" target="_blank" class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-bold hover:bg-gray-50 transition shadow-sm">代表note</a>
+                    <a href="https://prtimes.jp/main/html/rd/p/000000441.000037205.html" target="_blank" class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-bold hover:bg-gray-50 transition shadow-sm">20億円調達プレスリリース</a>
+                    <a href="https://biz.can-ly.com/news/m-and-a" target="_blank" class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-bold hover:bg-gray-50 transition shadow-sm">M&A（グループジョイン）情報</a>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <footer class="text-center py-10 text-gray-400 text-xs">
+        &copy; morich Co., Ltd. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
